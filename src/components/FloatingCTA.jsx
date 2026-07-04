@@ -33,10 +33,10 @@ const phoneIcon = (
 
 export default function FloatingCTA() {
   return (
-    <div className="fixed bottom-5 right-4 z-[90] flex flex-col gap-3 sm:bottom-6 sm:right-6">
+    <div className="fixed bottom-5 right-4 z-[90] flex flex-col gap-3 rounded-full border border-accent/30 bg-white/90 p-2 shadow-lg backdrop-blur-md sm:bottom-6 sm:right-6">
       <a
         href="#contact"
-        className="inline-flex items-center justify-center gap-2 rounded-full bg-forest-900 px-5 py-3 text-sm font-medium text-white shadow-[0_18px_40px_rgba(22,49,31,0.18)] transition duration-500 hover:-translate-y-1 hover:bg-forest-700 sm:px-6"
+        className="inline-flex items-center justify-center gap-2 rounded-full bg-accent px-5 py-3 text-sm font-medium text-white shadow-md transition duration-500 hover:-translate-y-1 hover:bg-accent/90 sm:px-6"
       >
         {assessmentIcon}
         <span>Schedule Free Assessment</span>
@@ -44,7 +44,7 @@ export default function FloatingCTA() {
 
       <a
         href="tel:+17782451919"
-        className="inline-flex items-center justify-center gap-2 rounded-full bg-forest-500 px-5 py-3 text-sm font-medium text-white shadow-[0_18px_40px_rgba(79,138,91,0.18)] transition duration-500 hover:-translate-y-1 hover:bg-forest-700 sm:px-6"
+        className="inline-flex items-center justify-center gap-2 rounded-full border border-accent/40 bg-white px-5 py-3 text-sm font-medium text-text shadow-md transition duration-500 hover:-translate-y-1 hover:bg-highlight sm:px-6"
       >
         {phoneIcon}
         <span>Speak with an Expert</span>

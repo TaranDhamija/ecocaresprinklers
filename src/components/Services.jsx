@@ -50,7 +50,7 @@ const Services = () => (
               boxShadow: "0 28px 80px rgba(17, 24, 39, 0.12)",
             }}
             transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
-            className="group rounded-[1.75rem] border border-black/5 bg-white/80 p-3 shadow-[0_18px_50px_rgba(17,24,39,0.06)] backdrop-blur-sm"
+            className="group rounded-[1.75rem] border border-black/5 bg-white/80 p-3 shadow-[0_8px_30px_rgba(0,0,0,0.05)] backdrop-blur-sm"
           >
             <Reveal delay={index + 1} className="rounded-[1.25rem]">
               <div className="flex h-full min-h-[18rem] flex-col justify-between rounded-[1.25rem] bg-[linear-gradient(180deg,#ffffff_0%,#f3f5ef_100%)] p-6">
@@ -58,7 +58,7 @@ const Services = () => (
                   <span className="text-[0.72rem] uppercase tracking-[0.28em] text-sage-600">
                     0{index + 1}
                   </span>
-                  <div className="h-10 w-10 rounded-full border border-forest-200 bg-forest-50 transition duration-500 group-hover:scale-110 group-hover:bg-forest-900" />
+                  <div className="h-10 w-10 rounded-full border border-primary bg-secondary transition duration-500 group-hover:scale-110 group-hover:bg-accent" />
                 </div>
                 <div className="mt-12">
                   <h3 className="font-display text-2xl text-forest-900">

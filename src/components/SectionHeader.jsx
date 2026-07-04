@@ -22,10 +22,10 @@ export default function SectionHeader({
           className={`${center ? "flex justify-center" : ""} mb-4`}
         >
           <span
-            className={`inline-flex items-center gap-2 rounded-full border px-4 py-1.5 text-sm font-medium ${
+            className={`heading-secondary inline-flex items-center gap-2 rounded-full border px-4 py-1.5 ${
               light
-                ? "border-white/20 bg-white/10 text-white"
-                : "border-forest-200 bg-forest-50 text-forest-700"
+                ? "border-white/20 bg-white/10 !text-white"
+                : "border-forest-200 bg-forest-50"
             }`}
           >
             {TagIcon && <TagIcon size={14} />}
@@ -43,8 +43,8 @@ export default function SectionHeader({
         <AnimatedText
           as="h2"
           text={title.replace(/<br\s*\/?>/gi, " ").replace(/<[^>]+>/g, "")}
-          className={`font-display text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl ${
-            light ? "text-white" : "text-forest-900"
+          className={`heading-primary text-3xl md:text-4xl lg:text-5xl ${
+            light ? "!text-white" : "text-forest-900"
           }`}
         />
       </motion.div>

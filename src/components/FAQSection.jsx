@@ -73,7 +73,7 @@ export default function FAQSection() {
                   delay: index * 0.04,
                   ease: luxuryEase,
                 }}
-                className={`overflow-hidden rounded-[1.75rem] border bg-white/88 shadow-[0_18px_50px_rgba(22,49,31,0.06)] transition ${
+                className={`overflow-hidden rounded-[1.75rem] border bg-white/88 shadow-[0_8px_30px_rgba(0,0,0,0.05)] transition ${
                   isOpen
                     ? "border-forest-300 shadow-[0_22px_70px_rgba(37,91,52,0.10)]"
                     : "border-black/5"

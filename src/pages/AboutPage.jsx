@@ -45,16 +45,16 @@ const steps = [
 export default function AboutPage() {
   return (
     <>
-      <section className="relative overflow-hidden bg-stone-950 px-6 pb-20 pt-32 text-white sm:pb-24 lg:pb-28">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,_rgba(197,225,201,0.18),_transparent_36%),linear-gradient(135deg,_#09110d_0%,_#132018_52%,_#20251f_100%)]" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(200,224,203,0.18),transparent_28%)]" />
+      <section className="relative overflow-hidden bg-text px-6 pb-20 pt-32 text-white sm:pb-24 lg:pb-28">
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(255,255,255,0.08),transparent_36%),linear-gradient(135deg,#2b2b2b_0%,#4f483f_52%,#6e675d_100%)]" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(194,168,120,0.18),transparent_28%)]" />
 
         <div className="relative mx-auto max-w-6xl text-center">
           <motion.div
             variants={fadeUp}
             initial="hidden"
             animate="visible"
-            className="mb-6 inline-flex rounded-full border border-white/15 bg-white/10 px-4 py-1.5 text-xs uppercase tracking-[0.3em] text-stone-200"
+            className="mb-6 inline-flex rounded-full border border-white/15 bg-white/12 px-4 py-1.5 text-xs uppercase tracking-[0.3em] text-white/76"
           >
             About Eco Cares
           </motion.div>
@@ -68,7 +68,7 @@ export default function AboutPage() {
             initial="hidden"
             animate="visible"
             custom={4}
-            className="mx-auto mt-6 max-w-3xl text-base leading-8 text-stone-200 sm:text-lg"
+            className="mx-auto mt-6 max-w-3xl text-base leading-8 text-white/80 sm:text-lg"
           >
             Eco Cares builds intelligent irrigation and landscape solutions that
             use water more responsibly, simplify maintenance, and create a more
@@ -82,7 +82,7 @@ export default function AboutPage() {
             custom={5}
             whileHover={{ y: -2 }}
             transition={{ duration: 0.35, ease: luxuryEase }}
-            className="mt-10 inline-flex items-center justify-center rounded-full bg-white px-7 py-3.5 text-sm font-medium text-stone-950 shadow-[0_22px_60px_rgba(255,255,255,0.12)]"
+            className="mt-10 inline-flex items-center justify-center rounded-full bg-accent px-7 py-3.5 text-sm font-medium text-white shadow-[0_8px_30px_rgba(0,0,0,0.05)]"
           >
             Explore Our Services
           </motion.a>
@@ -99,7 +99,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-[#eef2e8] px-6 py-20 sm:py-24">
+      <section className="bg-highlight px-6 py-20 sm:py-24">
         <div className="mx-auto max-w-7xl">
           <SectionHeader
             tag="What makes us different"
@@ -160,7 +160,7 @@ export default function AboutPage() {
                   delay: index * 0.08,
                   ease: luxuryEase,
                 }}
-                className="rounded-[1.75rem] border border-black/5 bg-white/82 p-7 shadow-[0_18px_50px_rgba(22,49,31,0.06)] backdrop-blur-sm"
+                className="rounded-[1.75rem] border border-black/5 bg-white/82 p-7 shadow-[0_8px_30px_rgba(0,0,0,0.05)] backdrop-blur-sm"
               >
                 <p className="text-[0.72rem] uppercase tracking-[0.28em] text-forest-700">
                   Step 0{index + 1}
@@ -177,7 +177,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-[#f6f4ee] px-6 py-20 sm:py-24">
+      <section className="bg-secondary px-6 py-20 sm:py-24">
         <div className="mx-auto max-w-4xl text-center">
           <SectionHeader
             tag="Trust"
@@ -187,9 +187,9 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-stone-950 px-6 py-20 text-white sm:py-24">
-        <div className="mx-auto max-w-4xl rounded-[2rem] border border-white/10 bg-white/6 px-6 py-12 text-center shadow-[0_28px_90px_rgba(0,0,0,0.22)] backdrop-blur-md sm:px-10">
-          <p className="text-[0.72rem] uppercase tracking-[0.32em] text-stone-300">
+      <section className="bg-text px-6 py-20 text-white sm:py-24">
+        <div className="mx-auto max-w-4xl rounded-[2rem] border border-white/10 bg-white/12 px-6 py-12 text-center shadow-[0_8px_30px_rgba(0,0,0,0.05)] backdrop-blur-md sm:px-10">
+          <p className="text-[0.72rem] uppercase tracking-[0.32em] text-white/60">
             Next step
           </p>
           <h2 className="mt-5 font-display text-4xl leading-tight text-white sm:text-5xl">
@@ -197,7 +197,7 @@ export default function AboutPage() {
           </h2>
           <a
             href="index.html#contact"
-            className="mt-8 inline-flex items-center justify-center rounded-full bg-white px-8 py-3.5 text-sm font-medium text-stone-950 shadow-[0_22px_60px_rgba(255,255,255,0.12)] transition duration-500 hover:-translate-y-0.5"
+            className="mt-8 inline-flex items-center justify-center rounded-full bg-accent px-8 py-3.5 text-sm font-medium text-white shadow-md transition duration-500 hover:-translate-y-0.5 hover:bg-accent/90"
           >
             Schedule Your Free Assessment
           </a>
